@@ -1,0 +1,222 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="Sub_Modal.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="Departments">
+          <Key>
+            <PropertyRef Name="DeptID" />
+          </Key>
+          <Property Name="DeptID" Type="int" Nullable="false" />
+          <Property Name="DeptName" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="Employee_Details">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="int" Nullable="false" />
+          <Property Name="Fullname" Type="varchar" MaxLength="50" />
+          <Property Name="Department" Type="int" />
+        </EntityType>
+        <EntityType Name="Employee_Personal_Details">
+          <Key>
+            <PropertyRef Name="EmpID" />
+          </Key>
+          <Property Name="EmpID" Type="int" Nullable="false" />
+          <Property Name="DOB" Type="date" />
+          <Property Name="City" Type="varchar" MaxLength="30" />
+          <Property Name="District" Type="varchar" MaxLength="30" />
+          <Property Name="BloodGroup" Type="varchar" MaxLength="3" />
+          <Property Name="MaritalStatus" Type="varchar" MaxLength="10" />
+        </EntityType>
+        <Association Name="fk_EmployeeDetails_Department">
+          <End Role="Departments" Type="Self.Departments" Multiplicity="0..1" />
+          <End Role="Employee_Details" Type="Self.Employee_Details" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Departments">
+              <PropertyRef Name="DeptID" />
+            </Principal>
+            <Dependent Role="Employee_Details">
+              <PropertyRef Name="Department" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="fk_EmployeePersonalDetails_fk">
+          <End Role="Employee_Details" Type="Self.Employee_Details" Multiplicity="1" />
+          <End Role="Employee_Personal_Details" Type="Self.Employee_Personal_Details" Multiplicity="0..1" />
+          <ReferentialConstraint>
+            <Principal Role="Employee_Details">
+              <PropertyRef Name="ID" />
+            </Principal>
+            <Dependent Role="Employee_Personal_Details">
+              <PropertyRef Name="EmpID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Function Name="DisplayAllTable" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+        <Function Name="displayTable" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="tableName" Type="nvarchar" Mode="In" />
+        </Function>
+        <EntityContainer Name="Sub_ModalStoreContainer">
+          <EntitySet Name="Departments" EntityType="Self.Departments" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Employee_Details" EntityType="Self.Employee_Details" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Employee_Personal_Details" EntityType="Self.Employee_Personal_Details" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="fk_EmployeeDetails_Department" Association="Self.fk_EmployeeDetails_Department">
+            <End Role="Departments" EntitySet="Departments" />
+            <End Role="Employee_Details" EntitySet="Employee_Details" />
+          </AssociationSet>
+          <AssociationSet Name="fk_EmployeePersonalDetails_fk" Association="Self.fk_EmployeePersonalDetails_fk">
+            <End Role="Employee_Details" EntitySet="Employee_Details" />
+            <End Role="Employee_Personal_Details" EntitySet="Employee_Personal_Details" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="Sub_Modal" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="Department">
+          <Key>
+            <PropertyRef Name="DeptID" />
+          </Key>
+          <Property Name="DeptID" Type="Int32" Nullable="false" />
+          <Property Name="DeptName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="Employee_Details" Relationship="Self.fk_EmployeeDetails_Department" FromRole="Departments" ToRole="Employee_Details" />
+        </EntityType>
+        <EntityType Name="Employee_Details">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" />
+          <Property Name="Fullname" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Department" Type="Int32" />
+          <NavigationProperty Name="Department1" Relationship="Self.fk_EmployeeDetails_Department" FromRole="Employee_Details" ToRole="Departments" />
+          <NavigationProperty Name="Employee_Personal_Details" Relationship="Self.fk_EmployeePersonalDetails_fk" FromRole="Employee_Details" ToRole="Employee_Personal_Details" />
+        </EntityType>
+        <EntityType Name="Employee_Personal_Details">
+          <Key>
+            <PropertyRef Name="EmpID" />
+          </Key>
+          <Property Name="EmpID" Type="Int32" Nullable="false" />
+          <Property Name="DOB" Type="DateTime" Precision="0" />
+          <Property Name="City" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="District" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="BloodGroup" Type="String" MaxLength="3" FixedLength="false" Unicode="false" />
+          <Property Name="MaritalStatus" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="Employee_Details" Relationship="Self.fk_EmployeePersonalDetails_fk" FromRole="Employee_Personal_Details" ToRole="Employee_Details" />
+        </EntityType>
+        <Association Name="fk_EmployeeDetails_Department">
+          <End Role="Departments" Type="Self.Department" Multiplicity="0..1" />
+          <End Role="Employee_Details" Type="Self.Employee_Details" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Departments">
+              <PropertyRef Name="DeptID" />
+            </Principal>
+            <Dependent Role="Employee_Details">
+              <PropertyRef Name="Department" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="fk_EmployeePersonalDetails_fk">
+          <End Role="Employee_Details" Type="Self.Employee_Details" Multiplicity="1" />
+          <End Role="Employee_Personal_Details" Type="Self.Employee_Personal_Details" Multiplicity="0..1" />
+          <ReferentialConstraint>
+            <Principal Role="Employee_Details">
+              <PropertyRef Name="ID" />
+            </Principal>
+            <Dependent Role="Employee_Personal_Details">
+              <PropertyRef Name="EmpID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="Sriram_Demo" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="Departments" EntityType="Self.Department" />
+          <EntitySet Name="Employee_Details" EntityType="Self.Employee_Details" />
+          <EntitySet Name="Employee_Personal_Details" EntityType="Self.Employee_Personal_Details" />
+          <AssociationSet Name="fk_EmployeeDetails_Department" Association="Self.fk_EmployeeDetails_Department">
+            <End Role="Departments" EntitySet="Departments" />
+            <End Role="Employee_Details" EntitySet="Employee_Details" />
+          </AssociationSet>
+          <AssociationSet Name="fk_EmployeePersonalDetails_fk" Association="Self.fk_EmployeePersonalDetails_fk">
+            <End Role="Employee_Details" EntitySet="Employee_Details" />
+            <End Role="Employee_Personal_Details" EntitySet="Employee_Personal_Details" />
+          </AssociationSet>
+          <FunctionImport Name="DisplayAllTable" ReturnType="Collection(Sub_Modal.DisplayAllTable_Result)" />
+          <FunctionImport Name="displayTable">
+            <Parameter Name="tableName" Mode="In" Type="String" />
+          </FunctionImport>
+        </EntityContainer>
+        <ComplexType Name="DisplayAllTable_Result">
+          <Property Type="Int32" Name="DeptID" Nullable="false" />
+          <Property Type="String" Name="DeptName" Nullable="true" MaxLength="50" />
+        </ComplexType>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="Sub_ModalStoreContainer" CdmEntityContainer="Sriram_Demo">
+          <EntitySetMapping Name="Departments">
+            <EntityTypeMapping TypeName="Sub_Modal.Department">
+              <MappingFragment StoreEntitySet="Departments">
+                <ScalarProperty Name="DeptID" ColumnName="DeptID" />
+                <ScalarProperty Name="DeptName" ColumnName="DeptName" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Employee_Details">
+            <EntityTypeMapping TypeName="Sub_Modal.Employee_Details">
+              <MappingFragment StoreEntitySet="Employee_Details">
+                <ScalarProperty Name="ID" ColumnName="ID" />
+                <ScalarProperty Name="Fullname" ColumnName="Fullname" />
+                <ScalarProperty Name="Department" ColumnName="Department" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Employee_Personal_Details">
+            <EntityTypeMapping TypeName="Sub_Modal.Employee_Personal_Details">
+              <MappingFragment StoreEntitySet="Employee_Personal_Details">
+                <ScalarProperty Name="EmpID" ColumnName="EmpID" />
+                <ScalarProperty Name="DOB" ColumnName="DOB" />
+                <ScalarProperty Name="City" ColumnName="City" />
+                <ScalarProperty Name="District" ColumnName="District" />
+                <ScalarProperty Name="BloodGroup" ColumnName="BloodGroup" />
+                <ScalarProperty Name="MaritalStatus" ColumnName="MaritalStatus" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionImportName="DisplayAllTable" FunctionName="Sub_Modal.Store.DisplayAllTable">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="Sub_Modal.DisplayAllTable_Result">
+                <ScalarProperty Name="DeptID" ColumnName="DeptID" />
+                <ScalarProperty Name="DeptName" ColumnName="DeptName" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <FunctionImportMapping FunctionImportName="displayTable" FunctionName="Sub_Modal.Store.displayTable" />
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

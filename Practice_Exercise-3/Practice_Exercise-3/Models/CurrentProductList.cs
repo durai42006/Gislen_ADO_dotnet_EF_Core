@@ -1,0 +1,11 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace Practice_Exercise_3.Models;
+
+public partial class CurrentProductList
+{
+    public int ProductId { get; set; }
+
+    public string ProductName { get; set; } = null!;
+}

@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ADO.NET-EF-Git\\Revised-Practice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECB4A-247C-42D3-BC93-9DEE37C4F705}|Revised-Practice\\Revised-Practice.csproj|d:\\ado.net-ef-git\\revised-practice\\revised-practice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECB4A-247C-42D3-BC93-9DEE37C4F705}|Revised-Practice\\Revised-Practice.csproj|solutionrelative:revised-practice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECB4A-247C-42D3-BC93-9DEE37C4F705}|Revised-Practice\\Revised-Practice.csproj|d:\\ado.net-ef-git\\revised-practice\\revised-practice\\classes\\oldclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECB4A-247C-42D3-BC93-9DEE37C4F705}|Revised-Practice\\Revised-Practice.csproj|solutionrelative:revised-practice\\classes\\oldclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECB4A-247C-42D3-BC93-9DEE37C4F705}|Revised-Practice\\Revised-Practice.csproj|d:\\ado.net-ef-git\\revised-practice\\revised-practice\\classes\\newclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECB4A-247C-42D3-BC93-9DEE37C4F705}|Revised-Practice\\Revised-Practice.csproj|solutionrelative:revised-practice\\classes\\newclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NewClass.cs",
+              "DocumentMoniker": "D:\\ADO.NET-EF-Git\\Revised-Practice\\Revised-Practice\\Classes\\NewClass.cs",
+              "RelativeDocumentMoniker": "Revised-Practice\\Classes\\NewClass.cs",
+              "ToolTip": "D:\\ADO.NET-EF-Git\\Revised-Practice\\Revised-Practice\\Classes\\NewClass.cs",
+              "RelativeToolTip": "Revised-Practice\\Classes\\NewClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T04:49:11.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OldClass.cs",
+              "DocumentMoniker": "D:\\ADO.NET-EF-Git\\Revised-Practice\\Revised-Practice\\Classes\\OldClass.cs",
+              "RelativeDocumentMoniker": "Revised-Practice\\Classes\\OldClass.cs",
+              "ToolTip": "D:\\ADO.NET-EF-Git\\Revised-Practice\\Revised-Practice\\Classes\\OldClass.cs",
+              "RelativeToolTip": "Revised-Practice\\Classes\\OldClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T04:46:23.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ADO.NET-EF-Git\\Revised-Practice\\Revised-Practice\\Program.cs",
+              "RelativeDocumentMoniker": "Revised-Practice\\Program.cs",
+              "ToolTip": "D:\\ADO.NET-EF-Git\\Revised-Practice\\Revised-Practice\\Program.cs",
+              "RelativeToolTip": "Revised-Practice\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T04:45:48.302Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

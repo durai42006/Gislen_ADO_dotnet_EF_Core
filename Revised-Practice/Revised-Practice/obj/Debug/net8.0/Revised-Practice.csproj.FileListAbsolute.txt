@@ -1,0 +1,14 @@
+D:\ADO.NET-EF-Git\Revised-Practice\Revised-Practice\bin\Debug\net8.0\Revised-Practice.exe
+D:\ADO.NET-EF-Git\Revised-Practice\Revised-Practice\bin\Debug\net8.0\Revised-Practice.deps.json
+D:\ADO.NET-EF-Git\Revised-Practice\Revised-Practice\bin\Debug\net8.0\Revised-Practice.runtimeconfig.json
+D:\ADO.NET-EF-Git\Revised-Practice\Revised-Practice\bin\Debug\net8.0\Revised-Practice.dll
+D:\ADO.NET-EF-Git\Revised-Practice\Revised-Practice\bin\Debug\net8.0\Revised-Practice.pdb
+D:\ADO.NET-EF-Git\Revised-Practice\Revised-Practice\obj\Debug\net8.0\Revised-Practice.GeneratedMSBuildEditorConfig.editorconfig
+D:\ADO.NET-EF-Git\Revised-Practice\Revised-Practice\obj\Debug\net8.0\Revised-Practice.AssemblyInfoInputs.cache
+D:\ADO.NET-EF-Git\Revised-Practice\Revised-Practice\obj\Debug\net8.0\Revised-Practice.AssemblyInfo.cs
+D:\ADO.NET-EF-Git\Revised-Practice\Revised-Practice\obj\Debug\net8.0\Revised-Practice.csproj.CoreCompileInputs.cache
+D:\ADO.NET-EF-Git\Revised-Practice\Revised-Practice\obj\Debug\net8.0\Revised-Practice.dll
+D:\ADO.NET-EF-Git\Revised-Practice\Revised-Practice\obj\Debug\net8.0\refint\Revised-Practice.dll
+D:\ADO.NET-EF-Git\Revised-Practice\Revised-Practice\obj\Debug\net8.0\Revised-Practice.pdb
+D:\ADO.NET-EF-Git\Revised-Practice\Revised-Practice\obj\Debug\net8.0\Revised-Practice.genruntimeconfig.cache
+D:\ADO.NET-EF-Git\Revised-Practice\Revised-Practice\obj\Debug\net8.0\ref\Revised-Practice.dll

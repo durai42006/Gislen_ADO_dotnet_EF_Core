@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EF-Framework-Practice", "EF-Framework-Practice\EF-Framework-Practice.csproj", "{9A8255F9-1A48-4484-841C-B05B3164426A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DB_First", "DB_First\DB_First.csproj", "{6E03C28E-32B0-4493-BBC6-11A20AA016A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodeFirst", "CodeFirst\CodeFirst.csproj", "{F97E4E58-3439-445C-9C48-BA2FA0FBF4D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercise_2", "Exercise_2\Exercise_2.csproj", "{F3CC0105-D75C-4860-89BB-A8D36BAA46E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Student Management System", "Student Management System\Student Management System.csproj", "{57D4D296-C6DA-4AFB-9567-A8325CC8B824}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutomatedDatabaseMigration", "AutomatedDatabaseMigration\AutomatedDatabaseMigration.csproj", "{C0E9A732-F486-44A3-963B-DE3C11AA6FCA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercise_3", "Exercise_3\Exercise_3.csproj", "{CDB10666-DB6E-491F-8133-DBF7EA3AB7C6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9A8255F9-1A48-4484-841C-B05B3164426A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A8255F9-1A48-4484-841C-B05B3164426A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A8255F9-1A48-4484-841C-B05B3164426A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A8255F9-1A48-4484-841C-B05B3164426A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E03C28E-32B0-4493-BBC6-11A20AA016A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E03C28E-32B0-4493-BBC6-11A20AA016A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E03C28E-32B0-4493-BBC6-11A20AA016A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E03C28E-32B0-4493-BBC6-11A20AA016A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F97E4E58-3439-445C-9C48-BA2FA0FBF4D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F97E4E58-3439-445C-9C48-BA2FA0FBF4D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F97E4E58-3439-445C-9C48-BA2FA0FBF4D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F97E4E58-3439-445C-9C48-BA2FA0FBF4D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F3CC0105-D75C-4860-89BB-A8D36BAA46E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3CC0105-D75C-4860-89BB-A8D36BAA46E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3CC0105-D75C-4860-89BB-A8D36BAA46E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3CC0105-D75C-4860-89BB-A8D36BAA46E8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57D4D296-C6DA-4AFB-9567-A8325CC8B824}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57D4D296-C6DA-4AFB-9567-A8325CC8B824}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57D4D296-C6DA-4AFB-9567-A8325CC8B824}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57D4D296-C6DA-4AFB-9567-A8325CC8B824}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C0E9A732-F486-44A3-963B-DE3C11AA6FCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0E9A732-F486-44A3-963B-DE3C11AA6FCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0E9A732-F486-44A3-963B-DE3C11AA6FCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0E9A732-F486-44A3-963B-DE3C11AA6FCA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CDB10666-DB6E-491F-8133-DBF7EA3AB7C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDB10666-DB6E-491F-8133-DBF7EA3AB7C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDB10666-DB6E-491F-8133-DBF7EA3AB7C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDB10666-DB6E-491F-8133-DBF7EA3AB7C6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {02C884B6-3CBB-443C-867C-982CEA2AD2F6}
+	EndGlobalSection
+EndGlobal
